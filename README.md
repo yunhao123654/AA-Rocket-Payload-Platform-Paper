@@ -1,8 +1,9 @@
 # Innovative Design Research on a Rocket-Carrying Payload Platform Aircraft
 ## Based on Bidirectional Utilization of Aerodynamic Drag — V1.20
 
-Author: Ccai-yunhao / Cai Yunhao (Yunhao-Cai)
-Founder & Chief Architect, Yuncheng Yunlian Xingji Internet of Things Technology Co., Ltd.
+Author: Ccai-yunhao / Cai Yunhao (Yunhao-Cai) — Independent Researcher
+All work in this repository was created solely by the author personally
+(with AI assistance); copyright belongs to the author himself, not to any company.
 Contact: yunhao12a@outlook.com
 
 First public disclosure: 2026-12-01 (this repository).
